@@ -7,7 +7,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="csrf-token" content="{{ csrf_token() }}">
 
-    <title>@yield('title', 'BuildPro ERP')</title>
+    <title>@yield('title', 'C1V1X')</title>
 
     {{-- Load saved theme before CSS to prevent flashing --}}
     <script>
@@ -64,7 +64,7 @@
 
             {{-- Footer --}}
             <footer class="app-footer">
-                <span>&copy; {{ date('Y') }} BuildPro ERP · Construction Company</span>
+                <span>&copy; {{ date('Y') }} C1V1X · Construction Company</span>
                 <span class="text-muted">v1.0</span>
             </footer>
 

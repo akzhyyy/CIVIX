@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Dashboard · BuildPro ERP')
+@section('title', 'Dashboard · C1V1X ERP')
 @section('page-title', 'Dashboard')
 @section('page-subtitle', 'Welcome back — here is your construction overview')
 
@@ -174,7 +174,6 @@
 
 @push('scripts')
 <script>
-    // Mobile sidebar toggle
     const toggle   = document.getElementById('sidebarToggle');
     const sidebar  = document.getElementById('appSidebar');
     const backdrop = document.getElementById('sidebarBackdrop');
